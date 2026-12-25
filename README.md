@@ -18,7 +18,7 @@
 
 ### Projects
 
-- **[Mell Store](ССЫЛКА_НА_РЕПОЗИТОРИЙ)** — Django electronics store
+- **[Mell Store](https://github.com/dimadev78/Mellstore)** — Django electronics store
 - **[AstroGo](ССЫЛКА_НА_РЕПОЗИТОРИЙ)** — Telegram VPN subscription bot
 
 ---
